@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Nice Girl</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+  <header>
+    <div class="logo"><img src="images/logo.jpg" alt="Nice Girl Logo" width="40" height="40">Nice Girl</div>
+    <button id="menu-btn" aria-label="Toggle menu">&#9776;</button>
+    <nav>
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Contact us</h1>
+      <p><strong>Address:</strong> Street 40, Hila, Babylon<br>
+         <strong>Phone:</strong> 07771001104<br>
+         <strong>Opening hours:</strong> 9:00 AM - 3:00 AM daily<br>
+        <strong>Delivery:</strong> 2,500 IQD (minimum order 7,000 IQD)</p>
+
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name">
+        <div class="error" id="name-error"></div>
+
+        <label for="email">Email</label>
+        <input type="email" id="email">
+        <div class="error" id="email-error"></div>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5"></textarea>
+        <div class="error" id="message-error"></div>
+
+        <p><button type="submit">Send</button></p>
+        <p id="success"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Nice Girl - Street 40, Hila, Babylon</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
